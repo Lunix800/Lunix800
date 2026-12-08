@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="assets/banner-pixel-roxo-v2.png">
-    <img src="assets/banner-pixel-roxo-animado-v2.gif" alt="Computador retrô, gato dormindo, café fumegante e um céu estrelado, em pixel art roxa" width="100%">
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/banner-pixel-roxo-v3.png">
+    <img src="assets/banner-pixel-roxo-animado-v3.gif" alt="Gato com o rabo pendurado na mesa, computador retrô, café fumegante e um céu estrelado, em pixel art roxa" width="100%">
   </picture>
 </p>
 
