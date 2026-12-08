@@ -1,5 +1,8 @@
 <p align="center">
-  <img src="assets/banner-pixel-roxo.png" alt="Computador retrô e um gato dormindo sob um céu estrelado, em pixel art roxa" width="100%">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/banner-pixel-roxo-v2.png">
+    <img src="assets/banner-pixel-roxo-animado.gif" alt="Computador retrô, gato dormindo, café fumegante e um céu estrelado, em pixel art roxa" width="100%">
+  </picture>
 </p>
 
 <h1 align="center">Oi, eu sou o William Honda ✨</h1>
